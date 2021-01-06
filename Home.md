@@ -1,0 +1,22 @@
+## Welcome to the dashboard wiki!
+
+### About Project
+ A dashboard application made using React. Within the app, there are two main roles, an admin and users. 
+  * Users can have multiple roles.
+  * The admin is set by default in the database and once logged in, he/she has the ability to see and edit all user details. Moreover only admin has the power to add a new user to the app.
+  * Once the admin adds a user, the new user can use the registered email id to login to the app.
+  * First login will prompt a create password field where the new user will set his/her password for the app. This password will be used for future logins.
+  * Logged in user will be able to see all users including themselves, but can only edit the details of one's own profile.
+
+### Technologies
+The main technology used in the project is React. Lets say, this is a react training project. Inside the project there are some additional dependencies as well. They are listed below.
+
+### Dependencies
+  * [Axios](https://www.npmjs.com/package/axios)
+  * [React - Redux](https://react-redux.js.org/)
+  * [Styled - components](https://styled-components.com/)
+  * [React - Modal](https://www.npmjs.com/package/react-modal)
+
+### Authors
+> Ann Susan
+> Thejus S
