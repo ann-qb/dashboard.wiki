@@ -9,7 +9,7 @@
   * Logged in user will be able to see all users including themselves, but can only edit the details of one's own profile.
 
 ### Technologies
-The main technology used in the project is React. Lets say, this is a react training project. Inside the project there are some additional dependencies as well. They are listed below.
+The main technology used in the project is [React](https://reactjs.org/). Lets say, this is a react training project. Inside the project there are some additional dependencies as well. They are listed below.
 
 ### Dependencies
   * [Axios](https://www.npmjs.com/package/axios)
