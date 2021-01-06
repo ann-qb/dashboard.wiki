@@ -19,4 +19,5 @@ The main technology used in the project is React. Lets say, this is a react trai
 
 ### Authors
 > Ann Susan
+
 > Thejus S
