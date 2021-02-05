@@ -1,15 +1,17 @@
 ## Welcome to the dashboard wiki!
 
 ### About Project
- A dashboard application made using React. Within the app, there are two main roles, an admin and users. 
-  * Users can have multiple roles.
-  * The admin is set by default in the database and once logged in, he/she has the ability to see and edit all user details. Moreover only admin has the power to add a new user to the app.
-  * Once the admin adds a user, the new user can use the registered email id to login to the app.
-  * First login will prompt a create password field where the new user will set his/her password for the app. This password will be used for future logins.
-  * Logged in user will be able to see all users including themselves, but can only edit the details of one's own profile.
-
+This is a React project created as part of industry training in [QBurst Technologies Pvt. Ltd.](https://www.qburst.com/)
+The beginning of this project can be traced back to December 2020 and it was born as a basic user dashboard application. At that time, this unnamed project had some basic tasks to perform. There was an admin who was able to:
+  * Add users.
+  * Edit existing users.
+  * Delete users and
+  * See the list of all users.
+The users can login after the admin adds them to the Database. The project had a strict authentication process backed by an elaborate Node server (and it still does).
+Later when these basic tasks were achieved, the developers decided to take the project to a whole new level by converting it to fully functional e-commerce website.That was the beginning of "Oddy E-commerce project". We must say, it was not easy. The app already had some functionalities that were not part of the e-commerce idea. But we figured out ways to fuse them together. Based on inspirations from giants like Flipkart and Amazon, we created our Oddy project. Finally, on February 2021, after 1.5 months of hard work, the app was finally ready for its first delivery. 
+Starting from the project structure creation to the final deployment, we developers had to face a lot of challenges and encountered literally hundreds of bugs. It was indeed a huge step. Learning and experimenting is a never ending journey for a developer and this project is our first gate.
 ### Technologies
-The main technology used in the project is [React](https://reactjs.org/). Lets say, this is a react training project. Inside the project there are some additional dependencies as well. They are listed below.
+The main technology used in the project is [React](https://reactjs.org/). Inside the project there are some additional dependencies as well. They are listed below.
 
 ### Dependencies
   * [Axios](https://www.npmjs.com/package/axios)
